@@ -1,0 +1,11 @@
+feature,importance
+categorical__grade_A,0.15023693
+numeric__int_rate,0.093212724
+numeric__term_months,0.08878407
+categorical__grade_B,0.02086184
+numeric__loan_income_ratio,0.01875242
+numeric__annual_inc,0.018117722
+categorical__purpose_small_business,0.018050546
+categorical__addr_state_FL,0.012553089
+numeric__inq_last_6mths,0.012227625
+categorical__purpose_credit_card,0.0120937275
